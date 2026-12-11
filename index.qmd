@@ -410,5 +410,5 @@ Undergraduate, master’s and doctoral teaching in labour economics, econometric
 
 ## Journals: metrics
 
-[SCImago](https://www.scimagojr.com/index.php)
-[Web of Science](https://jcr.clarivate.com/jcr/home?app=jcr&referrer=target%3Dhttps:%2F%2Fjcr.clarivate.com%2Fjcr%2Fhome&Init=Yes&authCode=null&SrcApp=IC2LS).
+- [SCImago Journal & Country Rank (SJR)](https://www.scimagojr.com/index.php)
+- [Journal Citation Reports (Web of Science)](https://jcr.clarivate.com/jcr/home?app=jcr&referrer=target%3Dhttps:%2F%2Fjcr.clarivate.com%2Fjcr%2Fhome&Init=Yes&authCode=null&SrcApp=IC2LS)
