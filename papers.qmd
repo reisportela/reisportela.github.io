@@ -20,7 +20,9 @@ This page lists peer-reviewed journal publications. Author names link to ORCID p
 ## Journals
 
 <ol reversed>
-  <li>"Timing of cloud computing and big data adoption: Cohort characteristics and firm performance", <em>Economics of Innovation and New Technology</em>, 2025. <a href="https://doi.org/10.1080/10438599.2025.2610338">doi</a><br>
+  <li>"Private Financing, R&amp;D, and Export Activity: Evidence from Portugal", <em>Economics Letters</em>, 263, 112876 (2026). <a href="https://doi.org/10.1016/j.econlet.2026.112876">DOI</a><br>
+  <a href="https://orcid.org/0000-0002-3340-1068">Pedro Bação</a>, António Martins, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
+  <li>"Timing of cloud computing and big data adoption: Cohort characteristics and firm performance", <em>Economics of Innovation and New Technology</em>, published online 5 January 2026. <a href="https://doi.org/10.1080/10438599.2025.2610338">doi</a><br>
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, Catia Cerqueira, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
   <li>"Mismatch Matters: Education and Productivity in Laggard and Frontier Firms", <em>Journal of Productivity Analysis</em>, 2025. <a href="https://doi.org/10.1007/s11123-025-00772-4">doi</a><br>
   Beatriz Rocha, Hugo Figueiredo, Carla Sa, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
@@ -40,7 +42,7 @@ This page lists peer-reviewed journal publications. Author names link to ORCID p
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, <a href="https://orcid.org/0000-0002-3265-1153">Helder Costa</a>, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, <a href="https://orcid.org/0000-0002-2254-2607">Miguel Rodrigues</a></li>
   <li>"Is the basic life-cycle theory of consumption becoming more relevant? Evidence from Portugal", <em>Review of Economics of the Household</em>, 2020. <a href="https://doi.org/10.1007/s11150-019-09471-0">doi</a><br>
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, <a href="https://orcid.org/0000-0002-3340-1068">Pedro Bacao</a>, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
-  <li>"The parental co-immunization hypothesis: An observational competing risks analysis", <em>Scientific Reports</em>, 2019. <a href="https://doi.org/10.1038/s41598-01939124-2">doi</a><br>
+  <li>"The parental co-immunization hypothesis: An observational competing risks analysis", <em>Scientific Reports</em>, 2019. <a href="https://doi.org/10.1038/s41598-019-39124-2">doi</a><br>
   <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Paul Schweinzer</li>
   <li>"EEE fees and the WEEE system - A model of efficiency and income in European countries", <em>Waste Management</em>, 2018. <a href="https://doi.org/10.1016/j.wasman.2018.08.008">doi</a><br>
   <a href="https://orcid.org/0000-0002-0709-3399">Rita Sousa</a>, Elsa Agante, Joao Cerejeira, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
@@ -62,7 +64,7 @@ This page lists peer-reviewed journal publications. Author names link to ORCID p
   <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Rob Alessie, Coen Teulings</li>
   <li>"Admission conditions and graduates' employability", <em>Studies in Higher Education</em>, 2009. <a href="https://doi.org/10.1080/03075070802688553">doi</a><br>
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Carla Sa</li>
-  <li>"Perceptions of the Bologna process: what do students' choices reveal?", <em>Higher Education</em>, 2009. <a href="https://doi.org/10.1007/s10734-0099205-1">doi</a><br>
+  <li>"Perceptions of the Bologna process: what do students' choices reveal?", <em>Higher Education</em>, 2009. <a href="https://doi.org/10.1007/s10734-009-9205-1">doi</a><br>
   <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Carla Sa, <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, Ana Rute Cardoso</li>
   <li>"Micro Foundations for Wage Flexibility: Wage Insurance at the Firm Level", <em>Scandinavian Journal of Economics</em>, 2009. <a href="https://doi.org/10.1111/j.1467-9442.2008.01553.x">doi</a><br>
   Ana Rute Cardoso, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>

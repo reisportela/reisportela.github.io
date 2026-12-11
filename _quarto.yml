@@ -3,16 +3,22 @@ project:
   output-dir: docs
   resources:
     - files/*
+    - portela_cv.pdf
+    - portela_cv_short.pdf
 
-book:
-  title: "Portela's page"
-  author: "Miguel Portela"
-  date: "15/10/2024"
+website:
+  title: "Miguel Portela"
+  site-url: "https://reisportela.github.io"
+  description: "Miguel Portela, economist at the University of Minho. Research, publications, software, teaching and policy work."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: papers.qmd
+        text: Publications
   search: true
-  chapters:
-    - index.qmd
-    - papers.qmd
 
 format:
   html:
     theme: cosmo
+    lang: en

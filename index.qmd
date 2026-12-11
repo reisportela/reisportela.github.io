@@ -87,7 +87,7 @@ body {
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
 }
 
-.panel h3 {
+.panel h3, .mp-contact h2 {
   font-family: "Space Grotesk", "Segoe UI", sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -134,59 +134,33 @@ body {
   background: #083c46;
 }
 
-.featured-paper {
-  margin-top: 1rem;
-  padding: 1rem;
-  border: 1px solid #b9d6dc;
-  border-radius: 14px;
-  background: #f0f8f9;
-}
 
-.featured-paper-label {
-  color: var(--accent);
-  font-family: "Space Grotesk", "Segoe UI", sans-serif;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+.mp-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
 }
-
-.featured-paper-title {
-  margin: 0.35rem 0 0.2rem;
-  font-weight: 600;
-  line-height: 1.3;
-}
-
-.featured-paper-authors {
-  margin-bottom: 0.8rem;
-  color: var(--ink-soft);
-  font-size: 0.9rem;
-}
-
-.featured-paper-links,
-.featured-paper-links p {
+.mp-contact a { overflow-wrap: anywhere; }
+.mp-quick-links, .mp-cv-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.55rem;
+  align-items: center;
+  gap: .55rem 1rem;
 }
-
-.featured-paper-links p {
-  margin: 0;
-}
-
-.featured-paper .cta {
-  padding: 0.5rem 0.8rem;
-  font-size: 0.85rem;
-}
-
-.cta-secondary {
-  border: 1px solid var(--accent);
-  background: #ffffff;
-  color: var(--accent);
-}
-
-.cta-secondary:hover {
-  background: #e3f1f3;
+.mp-quick-links { padding-top: 1.2rem; }
+.mp-quick-links a { font-family: "Space Grotesk", "Segoe UI", sans-serif; font-size: .92rem; }
+.mp-bio { margin-top: 1.6rem; }
+.mp-bio p:last-child { margin-bottom: 0; }
+.mp-intro { max-width: 46ch; margin-bottom: 0; }
+.cta-secondary { color: var(--accent); background: #fff; border: 1px solid var(--accent); }
+.cta-secondary:hover { color: #083c46; background: #e3f1f3; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 720px) {
+  .mp-hero-grid { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .hero { padding-top: 1.25rem; }
+  .panel { padding: 1rem; }
+  .hero .hero-photo { width: 125px; }
 }
 
 .hero-photo {
@@ -213,47 +187,50 @@ body {
 ```
 
 ::: {.hero}
-:::{.grid .grid-2}
+:::{.mp-hero-grid}
 ::: {}
-![](images/Portela.png){.hero-photo}
-# Miguel Portela
+<img class="hero-photo" src="images/Portela.png" alt="Portrait of Miguel Portela" width="170">
+<h1>Miguel Portela</h1>
 <div class="role">
   <div>Full Professor of Economics, <a href="https://www.eeg.uminho.pt/en/Pages/default.aspx">EEG</a>, <a href="https://www.uminho.pt/EN/Pages/default.aspx">Universidade do Minho</a></div>
   <div>Director, <a href="https://nipe.eeg.uminho.pt/en/">NIPE</a></div>
   <div>Co-Editor, <a href="https://link.springer.com/journal/10258">Portuguese Economic Journal</a></div>
 </div>
-<div class="page-title">Economics - Applied Econometrics - Labor Markets</div>
+<div class="page-title">Applied economics and econometrics</div>
+<p class="mp-intro">Labour markets, firm productivity, technology adoption and public policy, with a focus on Portuguese microdata.</p>
 <div class="link-row">
-<span class="pill">Bank of Portugal</span>
-<span class="pill">IZA (Bonn)</span>
+<a class="pill" href="https://bplim.bportugal.pt/participants/miguel-portela-0">Banco de Portugal · BPLIM</a>
+<a class="pill" href="https://www.iza.org/people/fellow/1380/miguel-portela">IZA@LISER Network</a>
 </div>
 :::
 ::: {}
-<div class="panel">
-<h3>Contact</h3>
-<p><strong>Email:</strong> miguel.portela@eeg.uminho.pt<br>
+<div class="panel mp-contact">
+<h2>Contact and researcher IDs</h2>
+<p><strong>Email:</strong> <a href="mailto:miguel.portela@eeg.uminho.pt">miguel.portela@eeg.uminho.pt</a><br>
 <strong>GitHub:</strong> <a href="https://github.com/reisportela">github.com/reisportela</a><br>
 <strong>ORCID:</strong> <a href="https://orcid.org/0000-0002-4721-2081">0000-0002-4721-2081</a><br>
 <strong>ResearcherID:</strong> <a href="https://www.webofscience.com/wos/author/record/C-4509-2008">C-4509-2008</a><br>
 <strong>ScopusID:</strong> <a href="https://www.scopus.com/authid/detail.uri?authorId=8550579200">8550579200</a><br>
-<strong>CIENCIAID:</strong> <a href="https://www.cienciavitae.pt/F112-51AF-9460">F112-51AF-9460</a></p>
-<p><a class="cta" href="portela_cv.pdf">Download CV (PDF)</a></p>
-<div class="featured-paper">
-<div class="featured-paper-label">New working paper</div>
-<div class="featured-paper-title"><em>xhdfe</em>: Fast high-dimensional fixed-effects estimation in Stata</div>
-<div class="featured-paper-authors">Miguel Portela and Tiago Tavares</div>
-<div class="featured-paper-links">
-<a class="cta" href="files/xhdfe_portela_tavares_11JUN2026.pdf">Read the paper (PDF)</a>
-<a class="cta cta-secondary" href="https://github.com/reisportela/xhdfe-xfe">xhdfe on GitHub</a>
+<strong>CIÊNCIA ID:</strong> <a href="https://www.cienciavitae.pt/F112-51AF-9460">F112-51AF-9460</a></p>
+<div class="mp-cv-links">
+<a class="cta" href="portela_cv.pdf">Full CV (PDF)</a>
+<a class="cta cta-secondary" href="portela_cv_short.pdf">Short CV (PDF)</a>
 </div>
 </div>
-</div>
-:::
 :::
 :::
 
-::: {.panel}
-Miguel Portela holds a PhD in Economics from the University of Amsterdam and is Full Professor of Economics at the University of Minho. He directs the Centre for Research in Economics and Management (NIPE) and serves as Co-Editor of the Portuguese Economic Journal. His research focuses on labor economics, firm performance, and applied econometrics, with special attention to the Portuguese economy. His work appears in journals such as *Econometrica*, *Labour Economics*, *Scandinavian Journal of Economics*, *Small Business Economics*, and *Regional Studies*.
+<nav class="mp-quick-links" aria-label="On this page">
+<a href="#publications">Publications</a>
+<a href="#research-software">Research software</a>
+<a href="#teaching">Teaching</a>
+<a href="#selected-consultancy">Consultancy</a>
+</nav>
+
+:::
+
+::: {.panel .mp-bio}
+Miguel Portela is Full Professor of Economics at the University of Minho, Director of the Centre for Research in Economics and Management (NIPE), and Co-Editor of the *Portuguese Economic Journal*. He holds a PhD in Economics from the University of Amsterdam and is a technical consultant to Banco de Portugal. His research uses Portuguese microdata to study labour markets, firm productivity, technology adoption and public policy. His work has appeared in *Econometrica*, *Labour Economics*, the *Scandinavian Journal of Economics*, *Small Business Economics*, *Regional Studies* and *Economics Letters*. He develops open-source statistical software and uses AI to support reproducible empirical research. He advises public institutions and private organisations on policy evaluation and applied data analysis, including in labour markets, education and capital markets.
 :::
 
 ## Education {#education}
@@ -266,7 +243,9 @@ Miguel Portela holds a PhD in Economics from the University of Amsterdam and is 
 </ul>
 :::
 
-## Publications
+## Publications {#publications}
+
+[Browse the peer-reviewed publication list](papers.qmd).
 
 ::: {.panel}
 ::: {.panel-tabset}
@@ -274,6 +253,8 @@ Miguel Portela holds a PhD in Economics from the University of Amsterdam and is 
 #### Highlights
 
 <ul class="pub-list">
+  <li><a href="https://doi.org/10.1016/j.econlet.2026.112876">Private Financing, R&amp;D, and Export Activity: Evidence from Portugal</a>, <em>Economics Letters</em>, 2026.</li>
+  <li><a href="https://doi.org/10.1080/10438599.2025.2610338">Timing of Cloud Computing and Big Data Adoption: Cohort Characteristics and Firm Performance</a>, <em>Economics of Innovation and New Technology</em>, published online in 2026.</li>
   <li>"Mismatch Matters: Education and Productivity in Laggard and Frontier Firms," <em>Journal of Productivity Analysis</em>, 2025.</li>
   <li>"Investment Grants and Firms' Productivity: How Effective is a Grant Booster Shot?," <em>Small Business Economics</em>, 2025.</li>
   <li>"Minimum Wage and Financially Distressed Firms: Another One Bites the Dust," <em>Labour Economics</em>, 2022.</li>
@@ -286,7 +267,9 @@ Miguel Portela holds a PhD in Economics from the University of Amsterdam and is 
 #### Full List (Peer-Reviewed Journals)
 
 <ol reversed>
-  <li>"Timing of cloud computing and big data adoption: Cohort characteristics and firm performance", <em>Economics of Innovation and New Technology</em>, 2025. <a href="https://doi.org/10.1080/10438599.2025.2610338">doi</a><br>
+  <li>"Private Financing, R&amp;D, and Export Activity: Evidence from Portugal", <em>Economics Letters</em>, 263, 112876 (2026). <a href="https://doi.org/10.1016/j.econlet.2026.112876">DOI</a><br>
+  <a href="https://orcid.org/0000-0002-3340-1068">Pedro Bação</a>, António Martins, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
+  <li>"Timing of cloud computing and big data adoption: Cohort characteristics and firm performance", <em>Economics of Innovation and New Technology</em>, published online 5 January 2026. <a href="https://doi.org/10.1080/10438599.2025.2610338">doi</a><br>
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, Catia Cerqueira, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
   <li>"Mismatch Matters: Education and Productivity in Laggard and Frontier Firms", <em>Journal of Productivity Analysis</em>, 2025. <a href="https://doi.org/10.1007/s11123-025-00772-4">doi</a><br>
   Beatriz Rocha, Hugo Figueiredo, Carla Sa, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
@@ -306,7 +289,7 @@ Miguel Portela holds a PhD in Economics from the University of Amsterdam and is 
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, <a href="https://orcid.org/0000-0002-3265-1153">Helder Costa</a>, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, <a href="https://orcid.org/0000-0002-2254-2607">Miguel Rodrigues</a></li>
   <li>"Is the basic life-cycle theory of consumption becoming more relevant? Evidence from Portugal", <em>Review of Economics of the Household</em>, 2020. <a href="https://doi.org/10.1007/s11150-019-09471-0">doi</a><br>
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, <a href="https://orcid.org/0000-0002-3340-1068">Pedro Bacao</a>, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
-  <li>"The parental co-immunization hypothesis: An observational competing risks analysis", <em>Scientific Reports</em>, 2019. <a href="https://doi.org/10.1038/s41598-01939124-2">doi</a><br>
+  <li>"The parental co-immunization hypothesis: An observational competing risks analysis", <em>Scientific Reports</em>, 2019. <a href="https://doi.org/10.1038/s41598-019-39124-2">doi</a><br>
   <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Paul Schweinzer</li>
   <li>"EEE fees and the WEEE system - A model of efficiency and income in European countries", <em>Waste Management</em>, 2018. <a href="https://doi.org/10.1016/j.wasman.2018.08.008">doi</a><br>
   <a href="https://orcid.org/0000-0002-0709-3399">Rita Sousa</a>, Elsa Agante, Joao Cerejeira, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
@@ -328,7 +311,7 @@ Miguel Portela holds a PhD in Economics from the University of Amsterdam and is 
   <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Rob Alessie, Coen Teulings</li>
   <li>"Admission conditions and graduates' employability", <em>Studies in Higher Education</em>, 2009. <a href="https://doi.org/10.1080/03075070802688553">doi</a><br>
   <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Carla Sa</li>
-  <li>"Perceptions of the Bologna process: what do students' choices reveal?", <em>Higher Education</em>, 2009. <a href="https://doi.org/10.1007/s10734-0099205-1">doi</a><br>
+  <li>"Perceptions of the Bologna process: what do students' choices reveal?", <em>Higher Education</em>, 2009. <a href="https://doi.org/10.1007/s10734-009-9205-1">doi</a><br>
   <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a>, Carla Sa, <a href="https://orcid.org/0000-0001-7933-7885">Fernando Alexandre</a>, Ana Rute Cardoso</li>
   <li>"Micro Foundations for Wage Flexibility: Wage Insurance at the Firm Level", <em>Scandinavian Journal of Economics</em>, 2009. <a href="https://doi.org/10.1111/j.1467-9442.2008.01553.x">doi</a><br>
   Ana Rute Cardoso, <a href="https://orcid.org/0000-0002-4721-2081">Miguel Portela</a></li>
@@ -355,6 +338,26 @@ Miguel Portela holds a PhD in Economics from the University of Amsterdam and is 
   <li>Os fluxos e as remuneracoes de sub- e sobre-escolarizados em Portugal no periodo 1995-2005 [The flows and wages of under- and over-educated workers in Portugal, 1995-2005], GEP, MTSS, Coleccao Cogitum, no. 23, 2009; ISBN: 978-972-704-328-6 (co-authors: Fernando Alexandre, Carla Sa, Joao Cerejeira Silva).</li>
 </ul>
 
+:::
+:::
+
+## Research software {#research-software}
+
+::: {.grid .grid-2}
+::: {.panel}
+### xhdfe
+
+Estimate linear models with multiple high-dimensional fixed effects in Stata, Python and R. Developed with Tiago Tavares.
+
+[Code and documentation](https://github.com/reisportela/xhdfe-xfe) · [Working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7271338)
+:::
+
+::: {.panel}
+### parqit
+
+Work directly with Parquet datasets in Stata, including datasets too large to load into memory.
+
+[Code and documentation](https://github.com/reisportela/parqit)
 :::
 :::
 
@@ -390,7 +393,7 @@ Miguel Portela holds a PhD in Economics from the University of Amsterdam and is 
 ## Teaching
 
 ::: {.panel}
-Graduate and doctoral teaching in labor economics, econometrics, and economics of education. Regular short courses in policy evaluation, econometrics with Stata, and applied data analysis for universities and public institutions in Portugal and abroad.
+Undergraduate, master’s and doctoral teaching in labour economics, econometrics, data science and the economics of education. Short courses cover policy evaluation, econometrics with Stata and applied data analysis, including the Nova SBE Summer School on Public Policy Evaluation Methodologies (2016, 2024 and 2025).
 :::
 
 ## Selected Consultancy
@@ -399,7 +402,9 @@ Graduate and doctoral teaching in labor economics, econometrics, and economics o
 <ul>
   <li>Technical consultant of the micro databases research infrastructure BPLIM (Laboratorio de Investigacao em Microdados), Economics and Research Department, Banco de Portugal, 2015 - ongoing.</li>
   <li>"Estudo sobre a dinamizacao do mercado de capitais" ["Study on the dynamization of the capital market"], Comissao do Mercado de Valores Mobiliarios (CMVM), 2025.</li>
-  <li>Data science consultancy, INE - Statistics Portugal, 2021/2022.</li>
+  <li>Data science consultancy, Ministry of Education, Science and Innovation, 2024 and 2025.</li>
+  <li>Technical team supporting the Independent Technical Commission on Lisbon-region airport capacity, 2023.</li>
+  <li>Data science consultancy, INE – Statistics Portugal, 2021–2022.</li>
   <li>External Collaboration Contract on "Empirical estimates for the causal relation between financialization and wage shares", International Labour Organization (ILO), 2016.</li>
 </ul>
 :::
