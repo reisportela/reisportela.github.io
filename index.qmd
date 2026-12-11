@@ -214,7 +214,6 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 <strong>CIÊNCIA ID:</strong> <a href="https://www.cienciavitae.pt/F112-51AF-9460">F112-51AF-9460</a></p>
 <div class="mp-cv-links">
 <a class="cta" href="portela_cv.pdf">Full CV (PDF)</a>
-<a class="cta cta-secondary" href="portela_cv_short.pdf">Short CV (PDF)</a>
 </div>
 </div>
 :::
